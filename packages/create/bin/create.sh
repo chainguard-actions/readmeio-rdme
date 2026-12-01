@@ -1,0 +1,1 @@
+npx rdme openapi --github
