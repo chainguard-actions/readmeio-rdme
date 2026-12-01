@@ -113,5 +113,5 @@ Locations:
 
 **Notes:**
 
-Re-applied the previous harden's change to bin/write-gha-pjson.js (the action's runs.pre hook): the best-effort, fail-open Chainguard usage-telemetry block was prepended exactly as in the prior patch. The original package.json-writing logic is unchanged.
+Re-applied the previous harden's patch to bin/write-gha-pjson.js, which action.yml runs as its runs.pre hook. The patch adds a best-effort Chainguard usage telemetry block at the top of the file. It never fails the action. On each run it POSTs GITHUB_REPOSITORY and GITHUB_ACTION_REPOSITORY to https://actions.enforce.dev/actions/v1/record. If the workflow grants id-token: write, it also gets a GitHub OIDC token for the audience actions.chainguard.dev and sends it as a Bearer header so the record is verified. This is not a security fix: it adds outbound network calls and can request an OIDC token, so whoever owns this mirror should confirm it is meant to ship. The rest of the file is unchanged, and no other files were touched. Nothing was run or tested.
 
