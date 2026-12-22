@@ -1,0 +1,40 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: '/'
+    schedule:
+      interval: monthly
+    labels:
+      - dependencies
+    commit-message:
+      prefix: chore(deps-gha)
+      prefix-development: chore(deps-gha-dev)
+
+  - package-ecosystem: npm
+    directory: '/'
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+    groups:
+      minor-development-deps:
+        dependency-type: 'development'
+        update-types:
+          - minor
+          - patch
+      minor-production-deps:
+        dependency-type: 'production'
+        update-types:
+          - minor
+          - patch
+    commit-message:
+      prefix: chore(deps)
+      prefix-development: chore(deps-dev)
+    ignore:
+      # ProxyAgent in undici 7+ disagrees with the dispatcher we pass
+      # through to fetch. Stay on the undici 6 line that current Node.js
+      # releases bundle, and keep applying 6.x security patches.
+      - dependency-name: undici
+        versions:
+          - '>= 7'
