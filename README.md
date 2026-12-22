@@ -28,6 +28,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v11.0.0 | [`v11.0.0`](https://github.com/chainguard-actions/readmeio-rdme/tree/v11.0.0) | [`aa29913`](https://github.com/readmeio/rdme/commit/aa29913550405bff6ea1698ebbdb330f7b8ea040) | [`HARDENING.md`](https://github.com/chainguard-actions/readmeio-rdme/blob/v11.0.0/HARDENING.md) |
 | v11.0.1 | [`v11.0.1`](https://github.com/chainguard-actions/readmeio-rdme/tree/v11.0.1) | [`fc9bbdf`](https://github.com/readmeio/rdme/commit/fc9bbdfe60307d5d9a7c54264ef54240320ca937) | [`HARDENING.md`](https://github.com/chainguard-actions/readmeio-rdme/blob/v11.0.1/HARDENING.md) |
 | v12.0.0 | [`v12.0.0`](https://github.com/chainguard-actions/readmeio-rdme/tree/v12.0.0) | [`971281d`](https://github.com/readmeio/rdme/commit/971281d1ad2b03a97156e9062df4d3ae07efc682) | [`HARDENING.md`](https://github.com/chainguard-actions/readmeio-rdme/blob/v12.0.0/HARDENING.md) |
+| v12.1.0 | [`v12.1.0`](https://github.com/chainguard-actions/readmeio-rdme/tree/v12.1.0) | [`045d529`](https://github.com/readmeio/rdme/commit/045d52998fe1f769138fa5f32511376f1c6979c2) | [`HARDENING.md`](https://github.com/chainguard-actions/readmeio-rdme/blob/v12.1.0/HARDENING.md) |
 
 ## Privacy
 
